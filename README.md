@@ -13,7 +13,7 @@ Santiago, Chile · [Correo / E-mail](mailto:avilesdante59@gmail.com) · [Perfil 
 
 ### Sobre mí
 
-Soy estudiante de **Ingeniería en Administración, mención Finanzas (Duoc UC)**, con formación técnica previa en administración y experiencia empresarial desde 2019. He fundado y administrado negocios de servicios técnicos, trabajado en **operaciones agrícolas con drones en Brasil** y participado en proyectos de análisis financiero, innovación sostenible y educación financiera.
+Soy técnico en Administración de Empresas, titulado en 2025 en Duoc UC, sede Plaza Vespucio. Actualmente estudio **Ingeniería en Administración, mención Finanzas (Duoc UC)** y tengo experiencia empresarial desde 2019. He fundado y administrado negocios de servicios técnicos, trabajado en **operaciones agrícolas con drones en Brasil** y participado en proyectos de análisis financiero, innovación sostenible y educación financiera.
 
 Busco oportunidades laborales en Chile en **análisis financiero, control de gestión, planificación, administración y operaciones**. Este repositorio muestra casos seleccionados y resultados verificables, sin replicar archivos privados de empresas o clientes.
 
@@ -55,7 +55,7 @@ Busco oportunidades laborales en Chile en **análisis financiero, control de ges
 
 ### Sobre mim
 
-Sou estudante de **Engenharia em Administração, com ênfase em Finanças, na Duoc UC (Chile)**, com formação técnica anterior em Administração e experiência empresarial desde 2019. Fundei e administrei empresas de serviços técnicos, atuei na **gestão de operações com drones para o setor agrícola no Brasil** e participei de projetos de análise financeira, inovação sustentável e educação financeira.
+Sou técnico em Administração de Empresas, formado em 2025 pela Duoc UC, campus Plaza Vespucio. Atualmente curso **Engenharia em Administração, com ênfase em Finanças, na Duoc UC (Chile)** e tenho experiência empresarial desde 2019. Fundei e administrei empresas de serviços técnicos, atuei na **gestão de operações com drones para o setor agrícola no Brasil** e participei de projetos de análise financeira, inovação sustentável e educação financeira.
 
 Busco oportunidades profissionais em **análise financeira, controladoria, planejamento, administração e operações**. Este repositório reúne casos selecionados, com distinção entre experiências profissionais, projetos acadêmicos e protótipos. Não disponibilizo dados privados de clientes ou empresas.
 

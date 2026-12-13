@@ -6,7 +6,7 @@ Santiago, Chile | [avilesdante59@gmail.com](mailto:avilesdante59@gmail.com) | [G
 
 ## Perfil
 
-Estudiante de Ingeniería en Administración, mención Finanzas (Duoc UC), con formación técnica previa en Administración y experiencia profesional desde 2019. Fundador de dos negocios de climatización y servicios técnicos, con experiencia en administración financiera y operacional, presupuestos, análisis de costos, compras, proveedores y dirección de proyectos. Trayectoria internacional en Brasil en operaciones de drones agrícolas. Conocimientos en análisis financiero, riesgo crediticio, estadística, probabilidades, Business Intelligence y herramientas de automatización. Portugués brasileño avanzado.
+Técnico en Administración de Empresas titulado en Duoc UC y estudiante de Ingeniería en Administración, mención Finanzas, en la misma institución. Experiencia profesional desde 2019. Fundador de dos negocios de climatización y servicios técnicos, con experiencia en administración financiera y operacional, presupuestos, análisis de costos, compras, proveedores y dirección de proyectos. Trayectoria internacional en Brasil en operaciones de drones agrícolas. Conocimientos en análisis financiero, riesgo crediticio, estadística, probabilidades, Business Intelligence y herramientas de automatización. Portugués brasileño avanzado.
 
 ## Experiencia
 
@@ -37,7 +37,7 @@ Estudiante de Ingeniería en Administración, mención Finanzas (Duoc UC), con f
 ## Formación y herramientas
 
 - **Ingeniería en Administración, mención Finanzas**, Duoc UC Plaza Vespucio — en curso, tercer año en 2026.
-- Formación técnica previa en Administración — institución y año de egreso pendientes de confirmar.
+- **Técnico en Administración de Empresas**, Duoc UC, sede Plaza Vespucio | Titulado en 2025.
 - **Finanzas:** presupuestos, flujos de caja, funciones financieras, análisis de datos, riesgo crediticio, estadística y probabilidades.
 - **Excel y BI:** Excel avanzado, Power Query, Power Pivot, macros, dashboards, Power BI y Looker Studio.
 - **ERP:** SAP Business One; experiencia transversal con acceso maestro.
